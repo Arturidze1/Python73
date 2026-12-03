@@ -1,4 +1,3 @@
-from .index import index
 from .home import home
 from .services import services
 from .specialists import specialists
